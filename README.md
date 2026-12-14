@@ -7,7 +7,7 @@
 | Universidad | Universidad Privada de Tacna (UPT) |
 | Curso | Construcción de Software II |
 | Semestre | 2026-II |
-| Docente | Ing.RICARDO EDUARDO VALCARCEL ALVARADO |
+| Docente | Mag. Ricardo Eduardo Valcárcel Alvarado |
 | Proyecto | SCAB-UPT |
 
 ## Integrantes
@@ -33,11 +33,12 @@ SCAB-UPT es un sistema de control de acceso biométrico orientado a los procesos
 
 | Aspecto | Estado |
 |---|---|
-| Desarrollo | Desarrollado y funcional en el entorno del proyecto |
+| Desarrollo | Panel web, agente biométrico y Kiosk disponibles para validación |
 | Catálogo de pruebas | 85 casos definidos (17 funcionalidades × 5 tipos de prueba) |
-| Ejecución de pruebas y evidencias | En proceso |
-| Documentación por iteraciones | En proceso de consolidación |
-| Implementación institucional | No realizada |
+| Pruebas verificadas | 15 escenarios unitarios aprobados. Evidencias de inicio de sesión e Historial para el rol Postulante |
+| Validaciones pendientes | Medición autorizada de CP-024, piloto con lector y revisión independiente del mantenimiento |
+| Documentación | Formatos del proyecto y anexos publicados en la Unidad III |
+| Implementación institucional | Pendiente |
 
 ## Organización del repositorio
 
@@ -53,6 +54,14 @@ construccion-software-II-SCAB-UPT/
 │   └── 06_Codigo_Fuente/
 ├── UNIDAD_02/
 └── UNIDAD_03/
+    ├── G02-Semana 01_ Evidencia de Pruebas de Software/
+    ├── G02-Semana 02_ Lab. Mantenimiento de Software (Avance 50_)/
+    ├── G02-Semana 03_ Plan de Mantenimiento (Finalizado 100_)/
+    └── G02-Documentos del Proyecto/
+        ├── 01_Formatos del Proyecto/
+        ├── 02_Anexos del Proyecto/
+        ├── 03_Codigo Fuente/
+        └── 04_Video Funcionalidad/
 ```
 
 ### UNIDAD_01 — Revisión y planificación del software
@@ -70,9 +79,22 @@ construccion-software-II-SCAB-UPT/
 
 Espacio reservado para los entregables, laboratorios y evidencias que se definan durante el desarrollo de la segunda unidad.
 
-### UNIDAD_03 — Desarrollo progresivo
+### UNIDAD_03 — Pruebas, mantenimiento y documentación final
 
-Espacio reservado para los entregables, laboratorios, pruebas y evidencias que correspondan a la tercera unidad.
+| Entrega | Contenido |
+|---|---|
+| [Semana 01](UNIDAD_03/G02-Semana%2001_%20Evidencia%20de%20Pruebas%20de%20Software/) | Plan de casos de prueba y documentación de mantenimiento |
+| [Semana 02](UNIDAD_03/G02-Semana%2002_%20Lab.%20Mantenimiento%20de%20Software%20%28Avance%2050_%29/) | Avance del Plan de Mantenimiento |
+| [Semana 03](UNIDAD_03/G02-Semana%2003_%20Plan%20de%20Mantenimiento%20%28Finalizado%20100_%29/) | Plan de Mantenimiento final, Acta de Reunión 13 y diapositivas |
+
+#### Documentos del proyecto
+
+| Acceso | Contenido |
+|---|---|
+| [Formatos del proyecto](UNIDAD_03/G02-Documentos%20del%20Proyecto/01_Formatos%20del%20Proyecto/) | Factibilidad, visión, SRS, SAD, informe final y propuesta |
+| [Anexos del proyecto](UNIDAD_03/G02-Documentos%20del%20Proyecto/02_Anexos%20del%20Proyecto/) | Diccionario de datos, documentación Scrum, estándar de programación, informe ejecutivo y entregas semanales |
+| [Código fuente (ZIP)](UNIDAD_03/G02-Documentos%20del%20Proyecto/03_Codigo%20Fuente/scab-upt-main-publico.zip) | Copia pública del proyecto con la credencial privada de Supabase retirada |
+| [Video de funcionalidad (RAR)](UNIDAD_03/G02-Documentos%20del%20Proyecto/04_Video%20Funcionalidad/G02-Semana%205.2%20Video%20funcional.rar) | Demostración del sistema para la Semana 5.2 |
 
 ## Flujo de trabajo
 
